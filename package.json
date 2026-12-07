@@ -1,0 +1,15 @@
+{
+  "name": "emeans",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "terse-sdk": "0.26.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
